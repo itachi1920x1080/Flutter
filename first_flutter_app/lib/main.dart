@@ -1,20 +1,19 @@
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
 
 void main() {
-  runApp(const MyFristApp());
+  runApp(const MyFirstApp());
 }
 
-class MyFristApp extends StatelessWidget {
-  const MyFristApp({super.key});
+class MyFirstApp extends StatelessWidget {
+  const MyFirstApp({super.key});
+
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      title: 'My First App',
+      title: 'My Profile App',
       theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(
-          seedColor: const Color.fromARGB(255, 6, 126, 218),
-        ),
+        colorScheme: ColorScheme.fromSeed(seedColor: Colors.green),
       ),
       home: const HomeScreen(),
     );
@@ -23,23 +22,24 @@ class MyFristApp extends StatelessWidget {
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Lesson 1 : Flutter '),
-        backgroundColor: Colors.blue,
+        title: const Text('My Profile App'),
+        backgroundColor: Colors.green,
         foregroundColor: Colors.white,
       ),
       body: const Center(
-        child: Text (
-          'Welcome to Flutter  ',
+        child: Text(
+          'Hello, I am VISAL - RUPP CS Student',
           style: TextStyle(
-            fontSize: 30,
+            fontSize: 20,
             fontWeight: FontWeight.bold,
-            color:Colors.blue
-          )
-        )
+            color: Colors.black87,
+          ),
+        ),
       ),
     );
   }
