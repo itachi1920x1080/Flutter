@@ -1,17 +1,35 @@
-# input_form
+# Input Form
 
-A new Flutter project.
+A Flutter app for entering product information. The form collects a product code, name, price, and category. It validates the required fields, asks for confirmation before saving, and displays a success message.
 
-## Getting Started
+## Workflow
 
-This project is a starting point for a Flutter application.
+![Product input form workflow diagram](image.jpeg)
 
-A few resources to get you started if this is your first Flutter project:
+## Features
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Enter a product code, name, and price.
+- Select a category.
+- Validate the form before continuing.
+- Confirm or cancel the save action.
+- Show a success message after confirmation.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Requirements
+
+- Flutter SDK
+- Dart SDK compatible with the version in `pubspec.yaml`
+
+## Run the app
+
+From the project directory, install dependencies and start the app:
+
+```bash
+flutter pub get
+flutter run
+```
+
+## Run tests
+
+```bash
+flutter test
+```
